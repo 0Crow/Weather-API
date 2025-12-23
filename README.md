@@ -1,2 +1,42 @@
-# Weather-API
-A weather application that allows users to search for a specific location, view its current weather, see a 6-day forecast, and locate it on an 2D map.
+# Weather
+
+A simple frontend weather demo (static UI). Can be extended to fetch real data from weather APIs.
+
+## Tech
+
+- HTML, CSS, JavaScript
+
+## Features
+
+- Static UI layout for current conditions and forecast (placeholder data)
+- Easy to extend to fetch live data
+
+## Run
+
+1. Open `weather.html` in your browser.
+
+## Files
+
+- `weather.html` — UI
+- `weather.css` — styles
+- `weather.js` — behavior and (optionally) fetch logic
+
+## Hooking up to a Weather API
+
+- Use a service like OpenWeatherMap API and store your API key and use in backend proxy to avoid exposing keys.
+
+Example fetch snippet (in `weather.js`):
+
+```javascript
+fetch(
+  `https://api.openweathermap.org/data/2.5/weather?q=London&appid=${API_KEY}`
+)
+  .then((res) => res.json())
+  .then((data) => {})
+  .catch((err) => console.error(err));
+```
+
+**Notes:**
+
+- Be mindful of CORS and API rate limits.
+- Consider adding fallback content for offline or failed requests.
