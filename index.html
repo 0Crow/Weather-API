@@ -14,17 +14,17 @@
     <div class="weather-wrapper">
 
         <div class="searchbar">
-            <input type="text" id="searchValue" placeholder="search city/country">
-            <button onclick="searchLocation()">Search</button>
+            <input type="text" id="searchValue" placeholder="search city/country"> <!--search area-->
+            <button onclick="searchLocation()">Search</button> <!--pass the search location to js-->
         </div>
 
         <div class="weather-box">
             <div class="weather-details">
-                <div class="details" id="details"></div>
+                <div class="details" id="details"></div> <!--displays current weather-->
 
-                <div class="six-days-forecast" id="six-days-forecast"></div>
+                <div class="six-days-forecast" id="six-days-forecast"></div> <!--displays six days weather forecast-->
             </div>
-            <div class="map" id="map"></div>
+            <div class="map" id="map"></div> <!--display the location on global map using location pin point-->
         </div>
 
     </div>
@@ -36,4 +36,5 @@
 
 <script src="weather.js"></script>
 </html>
+
 
